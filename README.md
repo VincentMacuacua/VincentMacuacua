@@ -76,7 +76,7 @@ AI-generated advertising videos for **any product category** — perfumes, food,
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VincentMacuacua&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com/?user=VincentMacuacua&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
